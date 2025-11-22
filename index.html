@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 Email Copywriting Tips · Retro Comic Infographic</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind config for retro comic theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Bangers', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
+            sans: ['Nunito', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif']
+          },
+          colors: {
+            comicYellow: '#FFE066',
+            comicRed: '#FF4136',
+            comicBlue: '#247BA0',
+            comicDark: '#111827',
+            comicCream: '#FFF9E6',
+            comicOutline: '#111827',
+            comicGreen: '#2ECC71',
+            comicPurple: '#B10DC9'
+          },
+          boxShadow: {
+            comicCard: '6px 6px 0 #111827'
+          },
+          borderRadius: {
+            comic: '1.25rem'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    body {
+      font-family: "Nunito", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: #FFE066;
+      background-image:
+        radial-gradient(circle at 0 0, rgba(0,0,0,0.06) 2px, transparent 0),
+        radial-gradient(circle at 25px 25px, rgba(0,0,0,0.06) 2px, transparent 0);
+      background-size: 50px 50px;
+      color: #111827;
+    }
+
+    h1, h2, h3 {
+      font-family: "Bangers", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: 0.04em;
+    }
+
+    header {
+      background: #FF4136;
+      color: #FFF9E6;
+      box-shadow: 0 4px 0 #111827;
+    }
+
+    .comic-card {
+      background-color: #FFF9E6;
+      border-radius: 1.25rem;
+      border: 3px solid #111827;
+      box-shadow: 6px 6px 0 #111827;
+    }
+
+    .comic-badge {
+      background: #111827;
+      color: #FFE066;
+      border-radius: 9999px;
+      padding: 0.15rem 0.7rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .tip-number-burst {
+      width: 40px;
+      height: 40px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 30% 30%, #FFF9E6 0, #FFF9E6 40%, #FF4136 41%, #111827 43%, #111827 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Bangers";
+      font-size: 1.1rem;
+      color: #111827;
+    }
+
+    .toy-toggle-group {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9999px;
+      border: 2px solid #111827;
+      background-color: #FFE066;
+      box-shadow: 3px 3px 0 #111827;
+    }
+
+    .toy-toggle-button {
+      font-size: 0.7rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 9999px;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #111827;
+    }
+
+    .toy-toggle-button.toy-active {
+      background-color: #111827;
+      color: #FFE066;
+    }
+
+    .jargon-hotspot {
+      position: relative;
+      border-bottom: 2px dotted #FF4136;
+      cursor: help;
+      font-weight: 600;
+    }
+
+    .jargon-tooltip {
+      position: fixed;
+      z-index: 40;
+      max-width: 260px;
+      padding: 0.45rem 0.6rem;
+      border-radius: 0.75rem;
+      background-color: #111827;
+      border: 2px solid #FFE066;
+      color: #FFF9E6;
+      font-size: 0.7rem;
+      line-height: 1.3;
+      pointer-events: none;
+      box-shadow: 4px 4px 0 #000000;
+    }
+
+    .beat-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #111827;
+    }
+
+    .cta-chip {
+      border-radius: 9999px;
+      border: 2px solid #111827;
+      padding: 0.25rem 0.8rem;
+      background: #2ECC71;
+      color: #111827;
+      font-weight: 700;
+      box-shadow: 3px 3px 0 #111827;
+      text-transform: uppercase;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+    }
+
+    .comic-ps {
+      border-top: 2px dashed #111827;
+      padding-top: 0.5rem;
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #111827;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+  <!-- Header -->
+  <header class="sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <div class="w-9 h-9 rounded-full bg-comicCream border-2 border-comicOutline flex items-center justify-center text-comicOutline">
+          <span class="font-display text-lg">✉️</span>
+        </div>
+        <div>
+          <div class="comic-badge mb-1">Email copy lab</div>
+          <h1 class="text-xl sm:text-2xl font-display leading-none">10 Email Copywriting Tips</h1>
+        </div>
+      </div>
+      <div class="hidden sm:flex flex-col items-end text-[11px] font-semibold tracking-wide">
+        <span>Retro comic edition</span>
+        <span class="text-comicDark/80 bg-comicCream px-2 py-0.5 rounded-full border-2 border-comicOutline mt-1">Built for fast reference</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-6 space-y-8">
+    <!-- Hero Section -->
+    <section id="hero" class="comic-card p-4 sm:p-6 grid gap-6 lg:grid-cols-5">
+      <article class="lg:col-span-3 space-y-4">
+        <div class="flex items-center justify-between gap-3">
+          <p class="beat-label">Hook</p>
+          <div class="toy-toggle-group" aria-label="View mode">
+            <button id="heroModePractice" class="toy-toggle-button toy-active" type="button">Practice view</button>
+            <button id="heroModeTheory" class="toy-toggle-button" type="button">Theory view</button>
+          </div>
+        </div>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-display leading-tight">
+          Turn quiet emails into clicks, replies, and sales
+        </h2>
+        <p id="heroText" class="text-sm sm:text-base">
+          These ten rules keep your email copy tight, focused, and easy to act on. Each one comes from tested behavior, not opinion. Use this sheet while you write and while you edit.
+        </p>
+        <ul class="text-sm space-y-1.5">
+          <li><span class="font-semibold">Goal:</span> help one reader feel seen, then move one step.</li>
+          <li><span class="font-semibold">Use case:</span> promos, launches, nurture emails, and weekly letters.</li>
+          <li><span class="font-semibold">Rule of thumb:</span> pick three tips to focus on for each new email.</li>
+        </ul>
+      </article>
+
+      <aside class="lg:col-span-2 space-y-3">
+        <div class="comic-card p-4">
+          <p class="beat-label mb-1">Impact vs effort</p>
+          <div class="h-48">
+            <canvas id="tipsChart" aria-label="Bar chart that scores email tips on impact and effort" role="img"></canvas>
+          </div>
+          <p class="text-[11px] mt-2">
+            Placeholder data. Hook, emotion, and specificity usually deliver large gains without much extra work.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tip 1 and 2 -->
+    <section class="grid gap-5 md:grid-cols-2">
+      <!-- Tip 1 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">1</div>
+          <div class="space-y-1">
+            <p class="beat-label">Open strong</p>
+            <h3 class="text-lg sm:text-xl">Start with a line that hooks fast</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          Your first line decides if the scroll stops. Use one short sentence with a clear purpose. No warm up. No throat clearing. Drop the problem or promise in the first breath.
+        </p>
+        <div class="grid grid-cols-2 gap-3 text-xs">
+          <div>
+            <p class="font-semibold mb-1">Weak opener</p>
+            <p>“Hope you are doing well. I wanted to share a few thoughts about email today.”</p>
+          </div>
+          <div>
+            <p class="font-semibold mb-1 text-comicRed">Strong opener</p>
+            <p>“Your last three campaigns lost money for the same simple reason.”</p>
+          </div>
+        </div>
+        <p class="text-[11px]">
+          Test: if you remove the first sentence, does the email get sharper. Trim until the answer is no.
+        </p>
+      </article>
+
+      <!-- Tip 2 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">2</div>
+          <div class="space-y-1">
+            <p class="beat-label">Aim at one reader</p>
+            <h3 class="text-lg sm:text-xl">Write like a private message</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          Replace “you all,” “everyone,” and “my audience” with one clear “you.” Picture a single reader and talk to them. This keeps tone sharp and sentences simple.
+        </p>
+        <ul class="text-sm list-disc list-inside space-y-1">
+          <li>Use second person through the whole email.</li>
+          <li>Remove phrases that feel like a stage announcement.</li>
+          <li>Read it aloud. It should sound like one person speaking to one person.</li>
+        </ul>
+        <p class="text-[11px]">
+          Check: if you forwarded this to a friend, would the wording still feel natural.
+        </p>
+      </article>
+    </section>
+
+    <!-- Tip 3 and 4 -->
+    <section class="grid gap-5 md:grid-cols-2">
+      <!-- Tip 3 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">3</div>
+          <div class="space-y-1">
+            <p class="beat-label">Emotion first</p>
+            <h3 class="text-lg sm:text-xl">Lead with what they feel</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          Before you explain logic, name the feeling that sits under the problem. Frustration, doubt, worry, relief, pride. When the emotion lands, attention rises and details matter more.
+        </p>
+        <div class="text-xs grid grid-cols-2 gap-3">
+          <div>
+            <p class="font-semibold mb-1">Dry lead</p>
+            <p>“Open rates fell by twelve percent last quarter.”</p>
+          </div>
+          <div>
+            <p class="font-semibold mb-1 text-comicRed">Emotional lead</p>
+            <p>“You keep refreshing your stats, and the numbers keep sliding the wrong way.”</p>
+          </div>
+        </div>
+        <p class="text-[11px]">
+          Ask: what does this situation feel like at midnight. Start there, then bring in the numbers.
+        </p>
+      </article>
+
+      <!-- Tip 4 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">4</div>
+          <div class="space-y-1">
+            <p class="beat-label">Use contrast</p>
+            <h3 class="text-lg sm:text-xl">Show before and after clearly</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          Contrast sharpens the problem and the promise. Paint life with the problem, then life once the change lands. Keep both pictures simple and concrete.
+        </p>
+
+        <div class="toy-toggle-group" aria-label="Before after lines">
+          <button id="contrastBeforeBtn" class="toy-toggle-button toy-active" type="button">Before</button>
+          <button id="contrastAfterBtn" class="toy-toggle-button" type="button">After</button>
+        </div>
+
+        <p id="contrastLine" class="mt-2 text-sm">
+          “You send campaigns and hope something hits, but most replies are unsubscribes.”
+        </p>
+
+        <p class="text-[11px]">
+          You can often write the whole email as one move from the “before” sentence to the “after” sentence.
+        </p>
+      </article>
+    </section>
+
+    <!-- Tip 5 and 6 -->
+    <section class="grid gap-5 md:grid-cols-2">
+      <!-- Tip 5 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">5</div>
+          <div class="space-y-1">
+            <p class="beat-label">One benefit</p>
+            <h3 class="text-lg sm:text-xl">Give each section one clear win</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          Overloading a paragraph with five benefits makes all of them easy to ignore. Pick one stand out result per section and make it hard to miss.
+        </p>
+        <ul class="text-sm list-disc list-inside space-y-1">
+          <li>Use a bold subhead that names the benefit.</li>
+          <li>Support it with one proof point or story, not seven.</li>
+          <li>Move to the next benefit in a new block of text.</li>
+        </ul>
+        <p class="text-[11px]">
+          Scan test: read only the bold parts and headings. You should still understand why the offer matters.
+        </p>
+      </article>
+
+      <!-- Tip 6 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">6</div>
+          <div class="space-y-1">
+            <p class="beat-label">Layout</p>
+            <h3 class="text-lg sm:text-xl">Use short paragraphs and white space</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          Big blocks of text scare busy readers. Keep most paragraphs to one or two sentences. Use line breaks to create rhythm and breathing room.
+        </p>
+        <ul class="text-sm list-disc list-inside space-y-1">
+          <li>Limit yourself to three lines per paragraph on desktop.</li>
+          <li>Break long sentences into two shorter ones.</li>
+          <li>Use bullets when you list more than two items.</li>
+        </ul>
+        <p class="text-[11px]">
+          View your email on a phone before sending. If any block looks like a wall, cut it.
+        </p>
+      </article>
+    </section>
+
+    <!-- Tip 7 and 8 -->
+    <section class="grid gap-5 md:grid-cols-2">
+      <!-- Tip 7 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">7</div>
+          <div class="space-y-1">
+            <p class="beat-label">Specificity</p>
+            <h3 class="text-lg sm:text-xl">Add numbers and details to every claim</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          Vague claims slide past the reader. Specific claims stick. Use numbers, time frames, and concrete outcomes wherever you can.
+        </p>
+        <div class="text-xs grid grid-cols-2 gap-3">
+          <div>
+            <p class="font-semibold mb-1">Vague</p>
+            <p>“Clients get better open rates with this approach.”</p>
+          </div>
+          <div>
+            <p class="font-semibold mb-1 text-comicRed">Specific</p>
+            <p>“Four recent clients raised open rates between 9 and 18 percent in six weeks.”</p>
+          </div>
+        </div>
+        <p class="text-[11px]">
+          Ask: where can I replace a fuzzy word with a number, a time window, or a real example.
+        </p>
+      </article>
+
+      <!-- Tip 8 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">8</div>
+          <div class="space-y-1">
+            <p class="beat-label">Timing</p>
+            <h3 class="text-lg sm:text-xl">Place your call to action after momentum</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          A <span class="jargon-hotspot" data-definition="CTA stands for call to action, the line that tells the reader what to do next.">CTA</span> works best once the reader already feels the problem and sees the benefit. Build tension and clarity first, then make the next step the obvious move.
+        </p>
+        <ul class="text-sm list-disc list-inside space-y-1">
+          <li>Sum up the main benefit in the line before the CTA.</li>
+          <li>Use verbs that describe the action in simple terms.</li>
+          <li>Match the promise in the button to the promise in the copy.</li>
+        </ul>
+        <div class="flex items-center gap-2 mt-1">
+          <span class="text-xs font-semibold">Example CTA:</span>
+          <span class="cta-chip">See the email examples</span>
+        </div>
+        <p class="text-[11px]">
+          If the CTA feels early, add one more line that tightens the payoff.
+        </p>
+      </article>
+    </section>
+
+    <!-- Tip 9 and 10 -->
+    <section class="grid gap-5 md:grid-cols-2">
+      <!-- Tip 9 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">9</div>
+          <div class="space-y-1">
+            <p class="beat-label">P.S.</p>
+            <h3 class="text-lg sm:text-xl">Reinforce the promise at the end</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          Many readers skim the body and jump straight to the bottom. Use the closing line to repeat the main promise in simple words and give one more chance to act.
+        </p>
+        <p class="text-sm comic-ps">
+          P.S. When your next email goes out, you will know exactly which line is doing the heavy lifting.
+        </p>
+        <p class="text-[11px]">
+          Keep the P.S. short, direct, and focused on one clear gain.
+        </p>
+      </article>
+
+      <!-- Tip 10 -->
+      <article class="comic-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <div class="tip-number-burst flex-shrink-0">10</div>
+          <div class="space-y-1">
+            <p class="beat-label">Testing</p>
+            <h3 class="text-lg sm:text-xl">Change one variable at a time</h3>
+          </div>
+        </div>
+        <p class="text-sm">
+          Random edits make it hard to learn. When you test emails, adjust one element per round. Subject line, CTA, or structure. Isolate the change so you can trust the result.
+        </p>
+
+        <div class="comic-card p-3 border-dashed border-2 border-comicOutline bg-comicYellow/40">
+          <p class="text-xs font-semibold mb-1">Simple testing plan</p>
+          <ol class="list-decimal list-inside text-xs space-y-1.5">
+            <li>Pick the metric that matters for this email.</li>
+            <li>Create two versions that differ in one clear way.</li>
+            <li>Send to similar segments at the same time.</li>
+            <li>Log the result and note the lesson.</li>
+          </ol>
+          <p class="text-[11px] mt-2">
+            Eppie’s rule. Every lift or drop should have a clear cause you can name.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Closing panel -->
+    <section class="comic-card p-4 sm:p-5 space-y-3">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+          <p class="beat-label">Closure</p>
+          <h2 class="text-xl sm:text-2xl font-display">How to use this sheet in real work</h2>
+        </div>
+        <div class="text-xs font-semibold text-right">
+          <p>Write, then pass once for “idea.”</p>
+          <p>Pass again for “language.”</p>
+        </div>
+      </div>
+      <ul class="text-sm list-disc list-inside space-y-1.5">
+        <li>Keep this open while drafting. Use tips 1 to 4 to shape the core idea.</li>
+        <li>Use tips 5 to 9 while editing layout, proof, and closing lines.</li>
+        <li>Apply tip 10 across several weeks so your list becomes a record of what works for your audience.</li>
+      </ul>
+      <p class="text-xs mt-2">
+        You do not need all ten tips in every email. Pick the few that match the goal, then test and keep what works.
+      </p>
+    </section>
+  </main>
+
+  <footer class="max-w-6xl mx-auto px-4 pb-6 text-[11px] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+    <p>Retro comic infographic. Built for copywriters who like checklists that live in the inbox.</p>
+    <p>Ready to drop into GitHub as index.html or adapt inside a larger page.</p>
+  </footer>
+
+  <script>
+    // Tips chart
+    const tipsCtx = document.getElementById('tipsChart').getContext('2d');
+
+    const tipsChart = new Chart(tipsCtx, {
+      type: 'radar',
+      data: {
+        labels: [
+          'Hook',
+          'One reader',
+          'Emotion',
+          'Contrast',
+          'Benefit focus',
+          'Layout',
+          'Specificity',
+          'CTA timing',
+          'P.S.',
+          'Testing'
+        ],
+        datasets: [
+          {
+            label: 'Impact',
+            data: [9, 8, 8, 7, 7, 6, 9, 8, 6, 7],
+            borderColor: '#FF4136',
+            backgroundColor: 'rgba(255,65,54,0.25)',
+            borderWidth: 2
+          },
+          {
+            label: 'Effort',
+            data: [5, 4, 5, 6, 6, 4, 5, 6, 3, 7],
+            borderColor: '#247BA0',
+            backgroundColor: 'rgba(36,123,160,0.25)',
+            borderWidth: 2
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            labels: {
+              color: '#111827',
+              font: { size: 10 }
+            }
+          }
+        },
+        scales: {
+          r: {
+            angleLines: {
+              color: 'rgba(0,0,0,0.2)'
+            },
+            grid: {
+              color: 'rgba(0,0,0,0.25)'
+            },
+            pointLabels: {
+              color: '#111827',
+              font: { size: 9 }
+            },
+            ticks: {
+              display: false,
+              beginAtZero: true,
+              max: 10
+            }
+          }
+        }
+      }
+    });
+
+    // Hero view toggle
+    const heroModePractice = document.getElementById('heroModePractice');
+    const heroModeTheory = document.getElementById('heroModeTheory');
+    const heroText = document.getElementById('heroText');
+
+    function setHeroMode(mode) {
+      const practice = mode === 'practice';
+      heroModePractice.classList.toggle('toy-active', practice);
+      heroModeTheory.classList.toggle('toy-active', !practice);
+
+      if (practice) {
+        heroText.textContent =
+          'These ten rules keep your email copy tight, focused, and easy to act on. Each one comes from tested behavior, not opinion. Use this sheet while you write and while you edit.';
+      } else {
+        heroText.textContent =
+          'Every tip here targets a leverage point in reader behavior. Hook controls attention, emotion moves energy, contrast shapes memory, and testing lets you prove which move created the shift.';
+      }
+    }
+
+    heroModePractice.addEventListener('click', function () {
+      setHeroMode('practice');
+    });
+
+    heroModeTheory.addEventListener('click', function () {
+      setHeroMode('theory');
+    });
+
+    // Contrast before after toggle
+    const contrastBeforeBtn = document.getElementById('contrastBeforeBtn');
+    const contrastAfterBtn = document.getElementById('contrastAfterBtn');
+    const contrastLine = document.getElementById('contrastLine');
+
+    function setContrastMode(mode) {
+      const before = mode === 'before';
+      contrastBeforeBtn.classList.toggle('toy-active', before);
+      contrastAfterBtn.classList.toggle('toy-active', !before);
+
+      if (before) {
+        contrastLine.textContent = '“You send campaigns and hope something hits, but most replies are unsubscribes.”';
+      } else {
+        contrastLine.textContent = '“Each send feels planned, and you know which line will earn the next reply before you hit schedule.”';
+      }
+    }
+
+    contrastBeforeBtn.addEventListener('click', function () {
+      setContrastMode('before');
+    });
+
+    contrastAfterBtn.addEventListener('click', function () {
+      setContrastMode('after');
+    });
+
+    // Jargon tooltips
+    const hotspotNodes = document.querySelectorAll('.jargon-hotspot');
+    let tooltipNode = null;
+
+    function ensureTooltip() {
+      if (!tooltipNode) {
+        tooltipNode = document.createElement('div');
+        tooltipNode.className = 'jargon-tooltip';
+        tooltipNode.style.display = 'none';
+        document.body.appendChild(tooltipNode);
+      }
+    }
+
+    function showTooltip(event, text) {
+      ensureTooltip();
+      tooltipNode.textContent = text;
+      tooltipNode.style.display = 'block';
+
+      const padding = 10;
+      const x = event.clientX + padding;
+      const y = event.clientY + padding;
+      tooltipNode.style.left = x + 'px';
+      tooltipNode.style.top = y + 'px';
+    }
+
+    function hideTooltip() {
+      if (tooltipNode) {
+        tooltipNode.style.display = 'none';
+      }
+    }
+
+    hotspotNodes.forEach(function (node) {
+      const def = node.getAttribute('data-definition') || '';
+      if (!def) return;
+
+      node.setAttribute('tabindex', '0');
+
+      node.addEventListener('mouseenter', function (e) {
+        showTooltip(e, def);
+      });
+
+      node.addEventListener('mouseleave', function () {
+        hideTooltip();
+      });
+
+      node.addEventListener('focus', function (e) {
+        showTooltip(e, def);
+      });
+
+      node.addEventListener('blur', function () {
+        hideTooltip();
+      });
+
+      node.addEventListener('click', function (e) {
+        if (tooltipNode && tooltipNode.style.display === 'block') {
+          hideTooltip();
+        } else {
+          showTooltip(e, def);
+        }
+      });
+    });
+
+    document.addEventListener('click', function (event) {
+      if (!tooltipNode || tooltipNode.style.display !== 'block') return;
+      if (!event.target.closest || !event.target.closest('.jargon-hotspot')) {
+        hideTooltip();
+      }
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        hideTooltip();
+      }
+    });
+
+    // Initial states
+    setHeroMode('practice');
+    setContrastMode('before');
+  </script>
+</body>
+</html>
